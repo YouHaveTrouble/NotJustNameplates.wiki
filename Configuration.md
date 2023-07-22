@@ -29,4 +29,4 @@ Decides if display should always be visible through walls. Possible values are `
 Section responsible for animating the displays. At least one frame is required for display to appear, even if there is no animation. Name of the frame does not matter as long as it's unique.
 
 #### text
-Text to display. This supports [minimessage format](https://docs.advntr.dev/minimessage/format.html), including <newline> tag. It also supports PlaceholderAPI placeholders. There is also one internal placeholder for player display name `%displayname%`.
+Text to display. This supports [minimessage format](https://docs.advntr.dev/minimessage/format.html), including \<newline\> tag. It also supports PlaceholderAPI placeholders. There is also one internal placeholder for player display name `%displayname%`.
