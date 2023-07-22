@@ -7,7 +7,7 @@ This section lists all the displays that can be used later on. There is no limit
 This is documentation for all entries inside "nameplates" section. Name of this section will decide what permission will be assigned to the display.
 
 ### refresh-rate
-How often to switch between frames (in ticks. If set to 0, transitions will be disabled.
+How often to switch between frames (in ticks). If set to 0, transitions will be disabled.
 
 ### billboard
 Display entity billboard type. Some of them might work funny, `vertical` is strongly suggested. Billboard options are as follows:
