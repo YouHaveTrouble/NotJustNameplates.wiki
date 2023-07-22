@@ -13,3 +13,5 @@
 - You will NOT receive support if you're using any kind of protocol hack (via* plugins, geyser, or similar). Those mess with packets in a way that is not realistically supportable for this plugin.
 
 - You WILL receive support if you find a bug that's caused by the plugin itself.
+
+- You can receive support [on discord here](https://discord.gg/j8KK5dGBps).
