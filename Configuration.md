@@ -43,3 +43,5 @@ Y scale for the display. Input is a float number, `1.0` is default size.
 #### scale-z
 Z scale for the display. Input is a float number, `1.0` is default size.
 
+# messages
+This section allows you to change messages plugin outputs
