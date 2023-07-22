@@ -30,3 +30,15 @@ Section responsible for animating the displays. At least one frame is required f
 
 #### text
 Text to display. This supports [minimessage format](https://docs.advntr.dev/minimessage/format.html), including \<newline\> tag. It also supports PlaceholderAPI placeholders. There is also one internal placeholder for player display name `%displayname%`.
+
+#### background
+Background color of the text. Color in a #RRGGBBAA format. For ex. `#FF000055` is red with 33% opacity.
+
+#### scale-x
+X scale for the display. Input is a float number, `1.0` is default size.
+
+#### scale-y
+Y scale for the display. Input is a float number, `1.0` is default size.
+
+#### scale-z
+Z scale for the display. Input is a float number, `1.0` is default size.
