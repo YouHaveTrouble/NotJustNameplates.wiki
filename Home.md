@@ -6,6 +6,11 @@
 
 - Purpur 1.20+ server - As plugin uses methods only available in purpur api, it is required to run purpur to get the plugin working. Display entities were added in 1.19.4, but api required for all the features used in the plugin requires at least version 1.20.
 
+## Compatibility
+
+### TAB
+To avoid incompatibilities with TAB plugin, go into TAB's config.yml, find `scoreboard-teams` section and change `enabled` to `false`. Then reload TAB.
+
 ## Support
 
 - You will NOT receive support if your support query is for configuring the plugin. Use the [Configuration reference](https://github.com/YouHaveTrouble/NotJustNameplates/wiki/Configuration).
