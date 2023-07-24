@@ -2,6 +2,8 @@
 
 ## [Configuration reference](https://github.com/YouHaveTrouble/NotJustNameplates/wiki/Configuration)
 
+## [Placeholder usage](https://github.com/YouHaveTrouble/NotJustNameplates/wiki/Placeholders)
+
 ## Requirements
 
 - Purpur 1.20+ server - As plugin uses methods only available in purpur api, it is required to run purpur to get the plugin working. Display entities were added in 1.19.4, but api required for all the features used in the plugin requires at least version 1.20.
