@@ -17,10 +17,10 @@ Display entity billboard type. Some of them might work funny, `vertical` is stro
 - `fixed` - no rotation
 
 ### interpolation-delay
-Interpolation delay property for text display entity. This values is in ticks.
+Interpolation delay property for text display entity. This value is in ticks.
 
 ### interpolation-duration
-Interpolation duration property for text display entity. This values is in ticks.
+Interpolation duration property for text display entity. This value is in ticks.
 
 ### see-through
 Decides if display should always be visible through walls. Possible values are `true` and `false`.
