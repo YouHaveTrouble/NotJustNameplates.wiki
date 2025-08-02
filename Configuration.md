@@ -61,5 +61,8 @@ Decides if text should be shadowed. Possible values are `true` and `false`.
 #### text-opacity
 Decides text opacity. Valid values are `0`-`255`. Values smaller or higher than that will be clamped to the max/min value.
 
+#### sneak-override
+Allows every option available in frame section. The options will activate if player is sneaking.
+
 # messages
 This section allows you to change messages plugin outputs
